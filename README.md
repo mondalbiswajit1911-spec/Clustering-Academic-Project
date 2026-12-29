@@ -1,7 +1,7 @@
 # Breakfast Cereal Clustering — Unsupervised Machine Learning Project
 
 ## 1. Project Overview
-This project applies **Unsupervised Machine Learning (Clustering)** to discover natural nutritional segments among **74 breakfast cereals** in `cereal.csv`. Every step — from data auditing and Exploratory Data Analysis (EDA) to preprocessing, optimal cluster selection, algorithm comparison, PCA visualization, and statistical cluster interpretation — is implemented and executed inside a single, beginner-friendly Jupyter Notebook (`Clustering_Academic_Project.ipynb`).
+This project applies **Unsupervised Machine Learning (Clustering)** to discover natural nutritional segments among **74 breakfast cereals** in `cereal.csv`. Every step — from data auditing  and Exploratory Data Analysis (EDA) to preprocessing, optimal cluster selection, algorithm comparison, PCA visualization, and statistical cluster interpretation — is implemented and executed inside a single, beginner-friendly Jupyter Notebook (`Clustering_Academic_Project.ipynb`).
 
 > **Note:** No separate project description file was present in the project directory alongside `cereal.csv`, so the project was designed around the dataset's actual nutritional features and standard academic clustering requirements.
 
